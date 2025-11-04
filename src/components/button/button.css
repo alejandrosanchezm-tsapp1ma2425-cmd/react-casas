@@ -1,0 +1,21 @@
+.btn-react {
+  padding: 10px 20px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background 0.3s ease;
+}
+
+
+.btn-react.primary {
+  background: linear-gradient(135deg, #4e54c8, #8f94fb);
+  color: white;
+}
+
+
+.btn-react.large {
+  width: 100%;
+  font-size: 18px;
+  padding: 12px 24px;
+}
